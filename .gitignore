@@ -1,0 +1,23 @@
+# secrets
+.env
+.env.*
+
+# local tooling
+.venv/
+.vscode/
+__pycache__/
+
+# generated
+build/
+out/
+out_*.png
+previews/
+cloud-out/
+
+# CRVD dataset frames: CC BY-NC-SA, academic use. Get them with sw/scripts/get_samples.sh
+sw/data/
+sw/samples/
+
+# personal working notes
+sw/docs/
+sw/nr_eval
