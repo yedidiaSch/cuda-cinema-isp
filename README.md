@@ -79,3 +79,6 @@ The image above is processed from the [CRVD dataset](https://github.com/cao-cong
 © Intelligent Imaging and Reconstruction Laboratory, Tianjin University) and is under
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), not the GPL.
 The dataset itself is not included.
+
+ProRes is a trademark of Apple Inc. This project is not affiliated with or certified by Apple.
+Encoding is done with FFmpeg.

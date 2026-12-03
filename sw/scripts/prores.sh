@@ -14,7 +14,7 @@ FPS="${2:-25}"
 enc() {   # enc <pattern> <out> <trc>
     ffmpeg -hide_banner -loglevel error -y -framerate "$FPS" -i "$DIR/$1" \
         -vf "scale=out_color_matrix=bt709:out_range=tv,format=yuv422p10le" \
-        -c:v prores_ks -profile:v 3 -vendor apl0 \
+        -c:v prores_ks -profile:v 3 \
         -colorspace bt709 -color_range tv -color_primaries "$4" -color_trc "$3" \
         "$DIR/$2"
     echo ">> $DIR/$2  ($(du -h "$DIR/$2" | cut -f1))"
