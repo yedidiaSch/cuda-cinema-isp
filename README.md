@@ -1,4 +1,4 @@
-# camera_imx
+# cuda-cinema-isp
 
 A GPU video pipeline that turns raw sensor data into cinema footage: Bayer raw in, 10-bit log ProRes 422 HQ out.
 Written in CUDA and C++. It is the reference design for a cinema camera whose pipeline will run on an FPGA.
